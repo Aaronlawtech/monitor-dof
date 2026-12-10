@@ -10,17 +10,6 @@ detecta lo relevante para regulación financiera y fintech, lo prioriza y avisa 
 **Autor:** Fernando Aaron Ortega Arango — abogado (UNAM) enfocado en regulación financiera, PLD y
 automatización legal · [LinkedIn](PENDIENTE-ENLACE-LINKEDIN)
 
-## Qué demuestra este proyecto
-
-- **Conocimiento regulatorio:** autoridades del sistema financiero mexicano (SHCP, CNBV, Banxico, UIF,
-  CONDUSEF, CNSF, CONSAR, SAT) y su normativa: Ley Fintech, disposiciones de carácter general, circulares
-  y prevención de lavado de dinero (PLD). Ese conocimiento se traduce en reglas de filtrado y de prioridad.
-- **Automatización legal:** Python (extracción del sumario oficial y análisis por reglas), GitHub Actions
-  (corrida diaria y avisos por Issue, sin servidores ni contraseñas) y la API de Claude (resumen,
-  obligaciones, plazos y riesgos de cada publicación, con salida estructurada).
-- **Criterio de cumplimiento:** cada hallazgo explica por qué se marcó, distingue prioridad alta, media
-  y baja, y remite siempre a la publicación oficial.
-
 ## ¿Por qué?
 
 Las reformas, disposiciones de carácter general y circulares que afectan a instituciones
