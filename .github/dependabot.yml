@@ -1,0 +1,15 @@
+# Dependabot revisa cada semana si hay versiones nuevas de las librerías de Python
+# y de las acciones del workflow, y propone el cambio (un "pull request") para que lo revises.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

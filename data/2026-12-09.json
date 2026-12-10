@@ -1,0 +1,911 @@
+{
+  "fecha": "2026-12-09",
+  "generado": "2026-12-09T20:10:28",
+  "total_publicaciones": 84,
+  "total_hallazgos": 2,
+  "resumen_dia": {
+    "conteo_prioridad": {
+      "alta": 2,
+      "media": 0,
+      "baja": 0
+    },
+    "fuente": "reglas",
+    "resumen": "2 hallazgos: 2 de prioridad alta.",
+    "puntos_clave": [
+      "Circular – SECRETARIA DE HACIENDA Y CREDITO PUBLICO: Circular Modificatoria 6/26 de la Única de Seguros y Fianzas.",
+      "Circular – SECRETARIA DE HACIENDA Y CREDITO PUBLICO: Circular Modificatoria 7/26 de la Única de Seguros y Fianzas."
+    ]
+  },
+  "hallazgos": [
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Circular Modificatoria 6/26 de la Única de Seguros y Fianzas.",
+      "id": "5807124",
+      "url": "https://sidof.segob.gob.mx/notas/5807124",
+      "relevancia": "alta",
+      "motivos": [
+        "palabra clave: \"circular\"",
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Circular",
+        "areas": [
+          "Seguros y fianzas"
+        ],
+        "prioridad": "alta",
+        "justificacion": "Clasificación automática por reglas: circular sobre seguros y fianzas."
+      }
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Circular Modificatoria 7/26 de la Única de Seguros y Fianzas.",
+      "id": "5807125",
+      "url": "https://sidof.segob.gob.mx/notas/5807125",
+      "relevancia": "alta",
+      "motivos": [
+        "palabra clave: \"circular\"",
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Circular",
+        "areas": [
+          "Seguros y fianzas"
+        ],
+        "prioridad": "alta",
+        "justificacion": "Clasificación automática por reglas: circular sobre seguros y fianzas."
+      }
+    }
+  ],
+  "publicaciones": [
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE RELACIONES EXTERIORES",
+      "titulo": "Cancelación del Exequátur número dos, expedido a favor del señor Alberto Limón Valerio, Cónsul Honorario de la República de Austria, en la ciudad de Tijuana.",
+      "id": "5807118",
+      "url": "https://sidof.segob.gob.mx/notas/5807118"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE RELACIONES EXTERIORES",
+      "titulo": "Cancelación del Exequátur número uno, expedido a favor del señor Constantine Apostolos Galanis Matzavinos, Cónsul Honorario de la República de Chipre, en la ciudad de Toluca.",
+      "id": "5807117",
+      "url": "https://sidof.segob.gob.mx/notas/5807117"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE RELACIONES EXTERIORES",
+      "titulo": "Cancelación del Exequátur número veintiuno, expedido a favor del señor Nathan Israel Goldzweig, Cónsul Honorario del Estado de Israel, en la ciudad de Cancún.",
+      "id": "5807120",
+      "url": "https://sidof.segob.gob.mx/notas/5807120"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE RELACIONES EXTERIORES",
+      "titulo": "Cancelación del Exequátur número dos, expedido a favor del señor Curtis Lowell Julich, Cónsul Honorario de la República de Senegal, en la Ciudad de México.",
+      "id": "5807119",
+      "url": "https://sidof.segob.gob.mx/notas/5807119"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE MARINA",
+      "titulo": "Aviso mediante el cual se dan a conocer las ligas electrónicas para la consulta de las Reglas de Operación del Puerto de Bahía Colonet de la Administración Portuaria Integral del Estado de Baja California, S.A. de C.V. (APIBC).",
+      "id": "5807122",
+      "url": "https://sidof.segob.gob.mx/notas/5807122"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Circular Modificatoria 6/26 de la Única de Seguros y Fianzas.",
+      "id": "5807124",
+      "url": "https://sidof.segob.gob.mx/notas/5807124"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Circular Modificatoria 7/26 de la Única de Seguros y Fianzas.",
+      "id": "5807125",
+      "url": "https://sidof.segob.gob.mx/notas/5807125"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Resolución final del procedimiento administrativo de examen de vigencia de las cuotas compensatorias impuestas a las importaciones de lámina rolada en frío originarias de la República Popular China, independientemente del país de procedencia.",
+      "id": "5807127",
+      "url": "https://sidof.segob.gob.mx/notas/5807127"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).",
+      "id": "5807128",
+      "url": "https://sidof.segob.gob.mx/notas/5807128"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-265-SE-2026, Válvulas de alivio de presión y vacío y dispositivos de relevo en baja presión y vacío para tanques atmosféricos.",
+      "id": "5807129",
+      "url": "https://sidof.segob.gob.mx/notas/5807129"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-266-SE-2026, Reparación de válvulas de relevo de presión (seguridad, seguridad-alivio y alivio) operadas por resorte y piloto; fabricadas de acero y bronce.",
+      "id": "5807130",
+      "url": "https://sidof.segob.gob.mx/notas/5807130"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-267-SE-2026, Industria del gas-Reguladores de baja presión para Gas L.P.-Especificaciones y métodos de prueba (cancelará a la NOM-015-SESH-2013).",
+      "id": "5807131",
+      "url": "https://sidof.segob.gob.mx/notas/5807131"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
+      "titulo": "Acuerdo por el que se establecen acciones de simplificación para trámites que se realizan ante la Secretaría de Infraestructura, Comunicaciones y Transportes.",
+      "id": "5807133",
+      "url": "https://sidof.segob.gob.mx/notas/5807133"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, el Estado de Oaxaca y el Municipio de Santa María Huatulco, que tiene por objeto otorgar Asistencia Técnica para la publicación de los Programas Parciales de Desarrollo Urbano de Aguaje El Zapote, Bajos de Coyula y Boca Vieja, y Bajos del Arenal.",
+      "id": "5807135",
+      "url": "https://sidof.segob.gob.mx/notas/5807135"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE CULTURA",
+      "titulo": "Aviso por el cual se da a conocer al público en general la dirección electrónica en donde se puede consultar el Código de Conducta del Centro de Capacitación Cinematográfica, A.C., (CCC).",
+      "id": "5807137",
+      "url": "https://sidof.segob.gob.mx/notas/5807137"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Sinaloa, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807139",
+      "url": "https://sidof.segob.gob.mx/notas/5807139"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Sonora, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807140",
+      "url": "https://sidof.segob.gob.mx/notas/5807140"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y el Instituto Estatal de las Mujeres de Tabasco, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807141",
+      "url": "https://sidof.segob.gob.mx/notas/5807141"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Tlaxcala, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807142",
+      "url": "https://sidof.segob.gob.mx/notas/5807142"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Yucatán, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807143",
+      "url": "https://sidof.segob.gob.mx/notas/5807143"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "INSTITUTO NACIONAL DE ECOLOGIA Y CAMBIO CLIMATICO",
+      "titulo": "Aviso por el que se da a conocer el Código de Conducta del Instituto Nacional de Ecología y Cambio Climático.",
+      "id": "5807145",
+      "url": "https://sidof.segob.gob.mx/notas/5807145"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL",
+      "titulo": "Aviso por el que se publica la información contenida en la solicitud de reconocimiento de la denominación de origen protegida en el extranjero Leskovacka Ljutenica en el territorio de los Estados Unidos Mexicanos.",
+      "id": "5807147",
+      "url": "https://sidof.segob.gob.mx/notas/5807147"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL",
+      "titulo": "Aviso por el que se publica la información contenida en la solicitud de reconocimiento de la denominación de origen protegida en el extranjero Larimar Barahona, en el territorio de los Estados Unidos Mexicanos.",
+      "id": "5807148",
+      "url": "https://sidof.segob.gob.mx/notas/5807148"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER JUDICIAL",
+      "dependencia": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "titulo": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 194/2025.",
+      "id": "5807150",
+      "url": "https://sidof.segob.gob.mx/notas/5807150"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasas de interés interbancarias de equilibrio.",
+      "id": "5807153",
+      "url": "https://sidof.segob.gob.mx/notas/5807153"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "id": "5807152",
+      "url": "https://sidof.segob.gob.mx/notas/5807152"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "id": "5807154",
+      "url": "https://sidof.segob.gob.mx/notas/5807154"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "INSTITUTO NACIONAL ELECTORAL",
+      "titulo": "Acuerdo del Consejo General del Instituto Nacional Electoral por el cual se informa sobre el cumplimiento a lo ordenado en el párrafo 488, así como los efectos 2 y 3 de la sentencia dictada por la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación, en el expediente del Juicio para la protección de los derechos político-electorales de la ciudadanía SUP-JDC- 338/2023 y acumulados.",
+      "id": "5807157",
+      "url": "https://sidof.segob.gob.mx/notas/5807157"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582800",
+      "id": "5807158",
+      "url": "https://sidof.segob.gob.mx/notas/5807158"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582838",
+      "id": "5807159",
+      "url": "https://sidof.segob.gob.mx/notas/5807159"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582929",
+      "id": "5807160",
+      "url": "https://sidof.segob.gob.mx/notas/5807160"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583364",
+      "id": "5807161",
+      "url": "https://sidof.segob.gob.mx/notas/5807161"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001203",
+      "id": "5807162",
+      "url": "https://sidof.segob.gob.mx/notas/5807162"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001204",
+      "id": "5807163",
+      "url": "https://sidof.segob.gob.mx/notas/5807163"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583103",
+      "id": "5807164",
+      "url": "https://sidof.segob.gob.mx/notas/5807164"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583424",
+      "id": "5807165",
+      "url": "https://sidof.segob.gob.mx/notas/5807165"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583355",
+      "id": "5807166",
+      "url": "https://sidof.segob.gob.mx/notas/5807166"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583159",
+      "id": "5807167",
+      "url": "https://sidof.segob.gob.mx/notas/5807167"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583356",
+      "id": "5807168",
+      "url": "https://sidof.segob.gob.mx/notas/5807168"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582706",
+      "id": "5807169",
+      "url": "https://sidof.segob.gob.mx/notas/5807169"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583397",
+      "id": "5807170",
+      "url": "https://sidof.segob.gob.mx/notas/5807170"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583152",
+      "id": "5807171",
+      "url": "https://sidof.segob.gob.mx/notas/5807171"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001209",
+      "id": "5807172",
+      "url": "https://sidof.segob.gob.mx/notas/5807172"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001213",
+      "id": "5807173",
+      "url": "https://sidof.segob.gob.mx/notas/5807173"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582431",
+      "id": "5807174",
+      "url": "https://sidof.segob.gob.mx/notas/5807174"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582935",
+      "id": "5807175",
+      "url": "https://sidof.segob.gob.mx/notas/5807175"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583366",
+      "id": "5807176",
+      "url": "https://sidof.segob.gob.mx/notas/5807176"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001212",
+      "id": "5807177",
+      "url": "https://sidof.segob.gob.mx/notas/5807177"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583121",
+      "id": "5807178",
+      "url": "https://sidof.segob.gob.mx/notas/5807178"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001207",
+      "id": "5807179",
+      "url": "https://sidof.segob.gob.mx/notas/5807179"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583148",
+      "id": "5807180",
+      "url": "https://sidof.segob.gob.mx/notas/5807180"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582933",
+      "id": "5807181",
+      "url": "https://sidof.segob.gob.mx/notas/5807181"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583150",
+      "id": "5807182",
+      "url": "https://sidof.segob.gob.mx/notas/5807182"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583361",
+      "id": "5807183",
+      "url": "https://sidof.segob.gob.mx/notas/5807183"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582813",
+      "id": "5807184",
+      "url": "https://sidof.segob.gob.mx/notas/5807184"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583398",
+      "id": "5807185",
+      "url": "https://sidof.segob.gob.mx/notas/5807185"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582768",
+      "id": "5807186",
+      "url": "https://sidof.segob.gob.mx/notas/5807186"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583153",
+      "id": "5807187",
+      "url": "https://sidof.segob.gob.mx/notas/5807187"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583362",
+      "id": "5807188",
+      "url": "https://sidof.segob.gob.mx/notas/5807188"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582778",
+      "id": "5807189",
+      "url": "https://sidof.segob.gob.mx/notas/5807189"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583183",
+      "id": "5807190",
+      "url": "https://sidof.segob.gob.mx/notas/5807190"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582556",
+      "id": "5807191",
+      "url": "https://sidof.segob.gob.mx/notas/5807191"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583391",
+      "id": "5807192",
+      "url": "https://sidof.segob.gob.mx/notas/5807192"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582985",
+      "id": "5807193",
+      "url": "https://sidof.segob.gob.mx/notas/5807193"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001211",
+      "id": "5807194",
+      "url": "https://sidof.segob.gob.mx/notas/5807194"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001210",
+      "id": "5807195",
+      "url": "https://sidof.segob.gob.mx/notas/5807195"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001208",
+      "id": "5807196",
+      "url": "https://sidof.segob.gob.mx/notas/5807196"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001205",
+      "id": "5807197",
+      "url": "https://sidof.segob.gob.mx/notas/5807197"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001215",
+      "id": "5807198",
+      "url": "https://sidof.segob.gob.mx/notas/5807198"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582923",
+      "id": "5807199",
+      "url": "https://sidof.segob.gob.mx/notas/5807199"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001206",
+      "id": "5807200",
+      "url": "https://sidof.segob.gob.mx/notas/5807200"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582944",
+      "id": "5807201",
+      "url": "https://sidof.segob.gob.mx/notas/5807201"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Procuraduría Federal de Protección al Ambiente - REF:014488",
+      "id": "5807202",
+      "url": "https://sidof.segob.gob.mx/notas/5807202"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Hacienda y Crédito Público - REF:014480",
+      "id": "5807205",
+      "url": "https://sidof.segob.gob.mx/notas/5807205"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Gobernación - REF:014479",
+      "id": "5807206",
+      "url": "https://sidof.segob.gob.mx/notas/5807206"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Agricultura y Desarrollo Rural - REF:014484",
+      "id": "5807207",
+      "url": "https://sidof.segob.gob.mx/notas/5807207"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Infraestructura, Comunicaciones y Transportes - REF:014485",
+      "id": "5807208",
+      "url": "https://sidof.segob.gob.mx/notas/5807208"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Comisión Nacional de Areas Naturales Protegidas - REF:014489",
+      "id": "5807204",
+      "url": "https://sidof.segob.gob.mx/notas/5807204"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Hacienda y Crédito Público - REF:014481",
+      "id": "5807210",
+      "url": "https://sidof.segob.gob.mx/notas/5807210"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Agricultura y Desarrollo Rural - REF:014483",
+      "id": "5807211",
+      "url": "https://sidof.segob.gob.mx/notas/5807211"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Cultura - REF:014487",
+      "id": "5807212",
+      "url": "https://sidof.segob.gob.mx/notas/5807212"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Economía - REF:014482",
+      "id": "5807213",
+      "url": "https://sidof.segob.gob.mx/notas/5807213"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Comisión Federal para la Protección contra Riesgos Sanitarios - REF:014490",
+      "id": "5807203",
+      "url": "https://sidof.segob.gob.mx/notas/5807203"
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL",
+      "dependencia": "AVISOS",
+      "titulo": "Secretaría de Infraestructura, Comunicaciones y Transportes - REF:014486",
+      "id": "5807209",
+      "url": "https://sidof.segob.gob.mx/notas/5807209"
+    }
+  ]
+}

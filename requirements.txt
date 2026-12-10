@@ -1,0 +1,5 @@
+# Versiones exactas, ya probadas. Dependabot propone las actualizaciones (sobre todo las de seguridad).
+requests==2.34.2
+beautifulsoup4==4.15.0
+PyYAML==6.0.4
+anthropic==2.16.0

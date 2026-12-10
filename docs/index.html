@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Seguridad: la página solo carga sus propios archivos (datos.js, icono) y no envía nada a otros sitios.
+     Los enlaces a SIDOF se abren en otra pestaña, así que no se ven afectados. -->
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+
+<title>Monitor DOF · Regulación fintech</title>
+<link rel="icon" href="icono.png">
+<style>
+  /* Tema naranja con negro */
+  :root {
+    color-scheme: dark;
+    --fondo: #0a0a0a;
+    --panel: #151515;
+    --texto: #f3f3f3;
+    --suave: #a6a6a6;
+    --borde: #2b2b2b;
+    --acento: #ff7a1a;
+    --sobre-acento: #0a0a0a;   /* texto encima del naranja */
+    --acento-suave: #2a1709;
+    --alta: #ff5c3a;
+    --alta-suave: #3a150d;
+    --media: #ffc042;
+    --media-suave: #33270b;
+    --sombra: none;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fondo); color: var(--texto);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--acento); }
+  .contenedor { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+
+  header { display: flex; align-items: center; gap: 14px; }
+  header img { width: 44px; height: 44px; border-radius: 10px; flex: none; }
+  header h1 { margin: 0; font-size: 24px; letter-spacing: -.01em; }
+  header h1 span { color: var(--acento); }
+  header p { margin: 4px 0 0; color: var(--suave); }
+  body { border-top: 4px solid var(--acento); }
+
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0; }
+  .cifra { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px; box-shadow: var(--sombra); }
+  .cifra b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+  .cifra span { color: var(--suave); font-size: 13px; }
+
+  nav { display: flex; gap: 4px; border-bottom: 1px solid var(--borde); margin-bottom: 20px; overflow-x: auto; }
+  nav button {
+    background: none; border: 0; border-bottom: 2px solid transparent; color: var(--suave);
+    font: inherit; font-weight: 600; padding: 10px 14px; cursor: pointer; white-space: nowrap;
+  }
+  nav button.activo { color: var(--texto); border-bottom-color: var(--acento); }
+  .contador { background: var(--acento); color: var(--sobre-acento); font-weight: 700; border-radius: 99px; font-size: 12px; padding: 1px 7px; margin-left: 6px; }
+
+  .barra { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+  .barra .espacio { flex: 1; }
+  input[type=search], select {
+    font: inherit; color: var(--texto); background: var(--panel); border: 1px solid var(--borde);
+    border-radius: 8px; padding: 7px 10px;
+  }
+  input[type=search] { min-width: 260px; flex: 1; }
+  .boton {
+    font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 8px;
+    padding: 6px 12px; border: 1px solid var(--borde); background: var(--panel); color: var(--texto);
+  }
+  a.boton { text-decoration: none; }
+  .boton:hover { border-color: var(--acento); }
+  .boton.principal { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+  .segmento { display: inline-flex; border: 1px solid var(--borde); border-radius: 8px; overflow: hidden; }
+  .segmento button { font: inherit; font-size: 13px; border: 0; background: var(--panel); color: var(--suave); padding: 6px 12px; cursor: pointer; }
+  .segmento button.activo { background: var(--acento-suave); color: var(--acento); font-weight: 600; }
+
+  .dia-titulo { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); margin: 22px 0 8px; }
+  .tarjeta {
+    background: var(--panel); border: 1px solid var(--borde); border-radius: 10px;
+    padding: 14px 16px; margin-bottom: 10px; box-shadow: var(--sombra);
+  }
+  .tarjeta.revisada { opacity: .62; }
+  .tarjeta .cabeza { display: flex; gap: 10px; align-items: flex-start; }
+  .tarjeta .titulo { font-weight: 600; text-decoration: none; color: var(--texto); }
+  .tarjeta .titulo:hover { color: var(--acento); text-decoration: underline; }
+  .titulo.recortado { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .meta { color: var(--suave); font-size: 13px; margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chip { font-size: 12px; background: var(--fondo); border: 1px solid var(--borde); border-radius: 99px; padding: 1px 8px; color: var(--suave); }
+  .acciones { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .insignia { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .05em; border-radius: 6px; padding: 2px 7px; margin-top: 2px; }
+  .insignia.alta { background: var(--alta-suave); color: var(--alta); }
+  .insignia.media { background: var(--media-suave); color: var(--media); }
+  .insignia.baja { background: var(--fondo); color: var(--suave); border: 1px solid var(--borde); }
+  .chip.area { background: var(--acento-suave); color: var(--acento); border-color: transparent; }
+  .chip.aviso { background: var(--media-suave); color: var(--media); border-color: transparent; }
+  .resumen-ia { margin: 8px 0 0; }
+  details.analisis { margin-top: 10px; border-top: 1px solid var(--borde); padding-top: 8px; }
+  details.analisis summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--acento); }
+  details.analisis h4 { margin: 10px 0 2px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); }
+  details.analisis ul { margin: 0; padding-left: 18px; }
+  details.analisis p { margin: 4px 0; }
+
+  .panel { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 16px 18px; box-shadow: var(--sombra); margin-bottom: 16px; }
+  .panel h2 { margin: 0 0 4px; font-size: 16px; }
+  .panel .sub { color: var(--suave); font-size: 13px; margin: 0 0 10px; }
+  .panel ul { margin: 6px 0 0; padding-left: 18px; }
+  .rejilla { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; align-items: start; }
+  .prioridades { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+  .prioridad-caja { border-radius: 8px; padding: 10px 12px; }
+  .prioridad-caja b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .prioridad-caja.alta { background: var(--alta-suave); color: var(--alta); }
+  .prioridad-caja.media { background: var(--media-suave); color: var(--media); }
+  .prioridad-caja.baja { background: var(--fondo); color: var(--suave); border: 1px solid var(--borde); }
+  .barra-area { display: flex; align-items: center; gap: 8px; width: 100%; background: none; border: 0; padding: 5px 0; cursor: pointer; font: inherit; font-size: 13px; color: var(--texto); text-align: left; }
+  .barra-area .nombre { width: 150px; flex: none; }
+  .barra-area .relleno { height: 8px; border-radius: 4px; background: var(--acento); }
+  .barra-area small { color: var(--suave); font-variant-numeric: tabular-nums; }
+  .barra-area:hover .nombre { color: var(--acento); text-decoration: underline; }
+  .fecha-clave { display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--borde); font-size: 13px; }
+  .fecha-clave:last-child { border-bottom: 0; }
+  .fecha-clave b { flex: none; width: 92px; font-variant-numeric: tabular-nums; }
+  .mini { padding: 8px 0; border-bottom: 1px solid var(--borde); font-size: 14px; }
+  .mini:last-child { border-bottom: 0; }
+  .mini a { color: var(--texto); text-decoration: none; font-weight: 600; }
+  .mini a:hover { color: var(--acento); text-decoration: underline; }
+  .estrella { background: none; border: 0; cursor: pointer; font-size: 18px; line-height: 1; color: var(--borde); padding: 0 2px; margin-left: auto; }
+  .estrella.activa { color: #d9a100; }
+
+  .vacio { text-align: center; color: var(--suave); padding: 48px 20px; background: var(--panel); border: 1px dashed var(--borde); border-radius: 10px; }
+  .vacio b { display: block; color: var(--texto); font-size: 17px; margin-bottom: 4px; }
+
+  .dos-columnas { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: start; }
+  .lista-dias { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; overflow: hidden; position: sticky; top: 12px; }
+  .lista-dias button {
+    display: flex; justify-content: space-between; width: 100%; text-align: left; font: inherit; font-size: 14px;
+    background: none; border: 0; border-bottom: 1px solid var(--borde); padding: 10px 14px; cursor: pointer; color: var(--texto);
+  }
+  .lista-dias button:last-child { border-bottom: 0; }
+  .lista-dias button.activo { background: var(--acento-suave); color: var(--acento); font-weight: 600; }
+  .lista-dias small { color: var(--suave); font-variant-numeric: tabular-nums; }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--suave); background: var(--fondo); }
+  td.fecha { white-space: nowrap; color: var(--suave); font-variant-numeric: tabular-nums; }
+  td.dep { color: var(--suave); font-size: 13px; width: 26%; }
+  td a { color: var(--texto); text-decoration: none; }
+  td a:hover { color: var(--acento); text-decoration: underline; }
+  .resumen { color: var(--suave); font-size: 13px; margin: 0 0 10px; }
+
+  .filtros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .filtros section { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px; }
+  .filtros h3 { margin: 0 0 4px; font-size: 15px; }
+  .filtros p { margin: 0 0 10px; color: var(--suave); font-size: 13px; }
+  .filtros ul { margin: 0; padding-left: 18px; }
+  .nota { margin-top: 16px; color: var(--suave); font-size: 13px; }
+  code { background: var(--fondo); border: 1px solid var(--borde); border-radius: 4px; padding: 0 4px; font-size: 12px; }
+
+  footer { margin-top: 40px; color: var(--suave); font-size: 12px; border-top: 1px solid var(--borde); padding-top: 14px; }
+
+  @media (max-width: 760px) {
+    .cifras { grid-template-columns: repeat(2, 1fr); }
+    .dos-columnas, .filtros, .rejilla { grid-template-columns: 1fr; }
+    .lista-dias { position: static; }
+    td.dep { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <header>
+    <img src="icono.png" alt="">
+    <div>
+      <h1>Monitor <span>DOF</span> · Regulación fintech</h1>
+      <p id="subtitulo"></p>
+    </div>
+  </header>
+
+  <div class="cifras" id="cifras"></div>
+
+  <nav id="pestanas">
+    <button data-vista="resumen">Resumen</button>
+    <button data-vista="nuevos">Nuevos<span class="contador" id="contador-nuevos"></span></button>
+    <button data-vista="anteriores">Anteriores</button>
+    <button data-vista="todas">Todas las publicaciones</button>
+    <button data-vista="filtros">Filtros</button>
+  </nav>
+
+  <main id="vista"></main>
+
+  <footer>
+    Fuente: SIDOF (sidof.segob.gob.mx). Herramienta de apoyo: confirma siempre contra la publicación oficial.
+    Lo que marcas como revisado o destacado se guarda solo en este navegador.
+  </footer>
+</div>
+
+<script>
+  // Se agrega ?v=<hora> para que el navegador no use una copia vieja de los datos.
+  const v = Date.now();
+  document.write(`<script src="datos.js?v=${v}"><\/script>`);
+</script>
+<script>
+// ---------------------------------------------------------------------------
+// Datos y estado
+// ---------------------------------------------------------------------------
+const D = window.DATOS || { dias: [], hallazgos: [], publicaciones: [], config: {} };
+const SIDOF = "https://sidof.segob.gob.mx";
+
+// Lo que el usuario marca se guarda en el navegador (localStorage).
+function leerConjunto(clave) {
+  try { return new Set(JSON.parse(localStorage.getItem(clave) || "[]")); } catch { return new Set(); }
+}
+function guardarConjunto(clave, conjunto) {
+  localStorage.setItem(clave, JSON.stringify([...conjunto]));
+}
+const revisados = leerConjunto("dof.revisados");
+const destacados = leerConjunto("dof.destacados");
+const idsHallazgos = new Set(D.hallazgos.map(h => h.id));
+
+const estado = {
+  vista: "resumen",
+  dia: D.dias.length ? D.dias[0].fecha : null,
+  diaResumen: D.dias.length ? D.dias[0].fecha : null,
+  prioridad: "todas",       // todas | alta | media | baja
+  area: "",
+  soloDestacados: false,
+  busquedaAnteriores: "",
+  busqueda: "",
+  fechaTodas: "",
+  dependenciaTodas: "",
+  limiteTodas: 100,
+};
+
+// ---------------------------------------------------------------------------
+// Utilidades
+// ---------------------------------------------------------------------------
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const normalizar = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function fechaLarga(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("es-MX", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+function fechaCorta(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("es-MX", { day: "2-digit", month: "short", year: "numeric" });
+}
+
+const ORDEN = { alta: 0, media: 1, baja: 2 };
+// Análisis de un hallazgo (los datos viejos sin análisis caen en un valor por defecto).
+const A = h => h.analisis || { fuente: "—", prioridad: h.relevancia === "alta" ? "media" : "baja", areas: [], tipo_acto: "" };
+const porPrioridad = lista => [...lista].sort((x, y) => ORDEN[A(x).prioridad] - ORDEN[A(y).prioridad]);
+const nuevos = () => porPrioridad(D.hallazgos.filter(h => !revisados.has(h.id)))
+  .sort((x, y) => y.fecha.localeCompare(x.fecha));
+const lista = xs => `<ul>${xs.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+
+// ---------------------------------------------------------------------------
+// Piezas de la interfaz
+// ---------------------------------------------------------------------------
+function detalleAnalisis(a) {
+  const secciones = [
+    ["A quién afecta", a.a_quien_afecta],
+    ["Cambios u obligaciones", a.cambios_u_obligaciones],
+    ["Fechas clave", (a.fechas_clave || []).map(f => `${f.fecha || "s/f"}: ${f.descripcion}`)],
+    ["Áreas de oportunidad", a.areas_de_oportunidad],
+    ["Riesgos", a.riesgos],
+  ].filter(([, xs]) => xs && xs.length);
+  return `
+    <details class="analisis">
+      <summary>Ver análisis${a.fuente === "ia" ? "" : " (por reglas)"}</summary>
+      ${secciones.map(([t, xs]) => `<h4>${t}</h4>${lista(xs)}`).join("")}
+      ${a.accion_sugerida ? `<h4>Acción sugerida</h4><p>${esc(a.accion_sugerida)}</p>` : ""}
+      <h4>Por qué esta prioridad</h4><p>${esc(a.justificacion || "—")}</p>
+      ${a.fuente !== "ia" ? `<p class="meta">Con una clave de API de Claude, aquí aparecen el resumen, a quién afecta, fechas clave, oportunidades y riesgos.</p>` : ""}
+    </details>`;
+}
+
+function tarjeta(h, { mostrarFecha = true } = {}) {
+  const revisado = revisados.has(h.id);
+  const destacado = destacados.has(h.id);
+  const a = A(h);
+  const meta = [mostrarFecha ? fechaCorta(h.fecha) : null, h.dependencia || h.organismo, a.tipo_acto, h.edicion]
+    .filter(Boolean).map(esc).join(" · ");
+  const chips = [
+    ...(a.areas || []).map(x => `<span class="chip area">${esc(x)}</span>`),
+    a.es_relevante === false ? `<span class="chip aviso">Posible falso positivo</span>` : "",
+    a.texto_recortado ? `<span class="chip aviso">Texto analizado parcialmente</span>` : "",
+    ...h.motivos.map(m => `<span class="chip">${esc(m)}</span>`),
+  ].join("");
+  return `
+    <article class="tarjeta ${revisado ? "revisada" : ""}">
+      <div class="cabeza">
+        <span class="insignia ${a.prioridad}" title="Prioridad">${a.prioridad.toUpperCase()}</span>
+        <a class="titulo recortado" href="${esc(h.url)}" target="_blank" rel="noopener" title="${esc(h.titulo)}">${esc(h.titulo)}</a>
+        <button class="estrella ${destacado ? "activa" : ""}" data-accion="destacar" data-id="${h.id}"
+          title="${destacado ? "Quitar de destacados" : "Destacar"}" aria-label="Destacar">★</button>
+      </div>
+      <div class="meta">${meta}</div>
+      ${a.resumen ? `<p class="resumen-ia">${esc(a.resumen)}</p>` : ""}
+      <div class="chips">${chips}</div>
+      ${h.analisis ? detalleAnalisis(a) : ""}
+      <div class="acciones">
+        <button class="boton" data-accion="revisar" data-id="${h.id}">${revisado ? "Marcar como nuevo" : "✓ Marcar como revisado"}</button>
+        <a class="boton" href="${SIDOF}/notas/docFuente/${h.id}" target="_blank" rel="noopener">Texto completo</a>
+      </div>
+    </article>`;
+}
+
+function vacio(titulo, texto) {
+  return `<div class="vacio"><b>${titulo}</b>${texto}</div>`;
+}
+
+function pintarCifras() {
+  const ultimo = D.dias[0];
+  const cifras = [
+    [ultimo ? ultimo.total_publicaciones : 0, "publicaciones en el último DOF"],
+    [ultimo ? ultimo.total_hallazgos : 0, "hallazgos en el último DOF"],
+    [nuevos().length, "pendientes de revisar"],
+    [D.dias.length, "días monitoreados"],
+  ];
+  document.getElementById("cifras").innerHTML =
+    cifras.map(([n, t]) => `<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join("");
+  document.getElementById("subtitulo").textContent = ultimo
+    ? `Último sumario: ${fechaLarga(ultimo.fecha)} · actualizado ${new Date(D.generado).toLocaleString("es-MX", { dateStyle: "medium", timeStyle: "short" })}`
+    : "Todavía no hay datos. Corre dof_monitor.py para generar el primer reporte.";
+  const n = nuevos().length;
+  const contador = document.getElementById("contador-nuevos");
+  contador.textContent = n;
+  contador.style.display = n ? "" : "none";
+}
+
+// ---------------------------------------------------------------------------
+// Vistas
+// ---------------------------------------------------------------------------
+function vistaResumen() {
+  if (!D.dias.length) return vacio("Sin datos", "Todavía no hay días procesados.");
+  const dia = D.dias.find(d => d.fecha === estado.diaResumen) || D.dias[0];
+  const r = dia.resumen_dia;
+  const delDia = porPrioridad(D.hallazgos.filter(h => h.fecha === dia.fecha));
+  const conteo = { alta: 0, media: 0, baja: 0 };
+  delDia.forEach(h => conteo[A(h).prioridad]++);
+
+  // Resumen del día + hallazgos agrupados por prioridad.
+  const grupos = ["alta", "media", "baja"].map(p => {
+    const grupo = delDia.filter(h => A(h).prioridad === p);
+    if (!grupo.length) return "";
+    return `<div class="dia-titulo">Prioridad ${p} · ${grupo.length}</div>` + grupo.map(h => tarjeta(h, { mostrarFecha: false })).join("");
+  }).join("");
+
+  // Áreas (todos los días): cuántos hallazgos de prioridad alta o media hay en cada una.
+  const porArea = {};
+  D.hallazgos.filter(h => A(h).prioridad !== "baja")
+    .forEach(h => (A(h).areas || []).forEach(a => porArea[a] = (porArea[a] || 0) + 1));
+  const areasOrdenadas = Object.entries(porArea).sort((x, y) => y[1] - x[1]);
+  const maximo = Math.max(1, ...areasOrdenadas.map(([, n]) => n));
+  const barras = areasOrdenadas.map(([a, n]) => `
+    <button class="barra-area" data-accion="ir-area" data-area="${esc(a)}" title="Ver hallazgos de ${esc(a)}">
+      <span class="nombre">${esc(a)}</span>
+      <span class="relleno" style="width:${Math.round(n / maximo * 100)}px"></span><small>${n}</small>
+    </button>`).join("");
+
+  // Fechas clave de hoy en adelante (solo las que traen fecha exacta del análisis con IA).
+  const hoy = new Date().toISOString().slice(0, 10);
+  const fechas = D.hallazgos.flatMap(h => (A(h).fechas_clave || [])
+      .filter(f => /^\d{4}-\d{2}-\d{2}$/.test(f.fecha) && f.fecha >= hoy)
+      .map(f => ({ ...f, h })))
+    .sort((x, y) => x.fecha.localeCompare(y.fecha)).slice(0, 8);
+
+  // Áreas de oportunidad (las más recientes, del análisis con IA).
+  const oportunidades = D.hallazgos.filter(h => (A(h).areas_de_oportunidad || []).length && A(h).prioridad !== "baja").slice(0, 6);
+
+  const sinIA = !D.hallazgos.some(h => A(h).fuente === "ia");
+  const avisoIA = `<p class="sub">Disponible cuando el análisis usa IA (configura <code>ANTHROPIC_API_KEY</code>).</p>`;
+
+  return `
+    <div class="barra">
+      <select id="dia-resumen">
+        ${D.dias.map(d => `<option value="${d.fecha}" ${d.fecha === dia.fecha ? "selected" : ""}>${esc(fechaLarga(d.fecha))}</option>`).join("")}
+      </select>
+    </div>
+    <div class="rejilla">
+      <div>
+        <section class="panel">
+          <h2>Resumen del día</h2>
+          <p class="sub">${dia.total_hallazgos} hallazgos de ${dia.total_publicaciones} publicaciones · ${r && r.fuente === "ia" ? "redactado con IA" : "generado por reglas"}</p>
+          <p style="margin:0">${esc(r ? r.resumen : "Este día se procesó antes de que existiera el análisis.")}</p>
+          ${r && r.puntos_clave && r.puntos_clave.length ? lista(r.puntos_clave) : ""}
+          <div class="prioridades">
+            ${["alta", "media", "baja"].map(p => `<div class="prioridad-caja ${p}"><b>${conteo[p]}</b>Prioridad ${p}</div>`).join("")}
+          </div>
+        </section>
+        ${grupos || vacio("Sin hallazgos", "Ese día no hubo publicaciones relevantes.")}
+      </div>
+      <div>
+        <section class="panel">
+          <h2>Por área</h2>
+          <p class="sub">Hallazgos de prioridad alta o media, todos los días. Haz clic para verlos.</p>
+          ${barras || `<p class="sub">Sin datos todavía.</p>`}
+        </section>
+        <section class="panel">
+          <h2>Próximas fechas clave</h2>
+          ${sinIA ? avisoIA : fechas.length ? fechas.map(f => `
+            <div class="fecha-clave"><b>${esc(fechaCorta(f.fecha))}</b>
+              <span>${esc(f.descripcion)}<br><a href="${esc(f.h.url)}" target="_blank" rel="noopener" class="meta">${esc(f.h.titulo.slice(0, 80))}…</a></span>
+            </div>`).join("") : `<p class="sub">No hay fechas próximas registradas.</p>`}
+        </section>
+        <section class="panel">
+          <h2>Áreas de oportunidad</h2>
+          ${sinIA ? avisoIA : oportunidades.length ? oportunidades.map(h => `
+            <div class="mini"><a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.titulo.slice(0, 90))}${h.titulo.length > 90 ? "…" : ""}</a>
+              ${lista(A(h).areas_de_oportunidad)}</div>`).join("") : `<p class="sub">Sin oportunidades identificadas todavía.</p>`}
+        </section>
+      </div>
+    </div>`;
+}
+
+function vistaNuevos() {
+  const lista = nuevos();
+  if (!lista.length) return vacio("Estás al día ✓", "No hay hallazgos pendientes de revisar.");
+  // Agrupar por fecha (ya vienen del más reciente al más antiguo).
+  const porFecha = {};
+  lista.forEach(h => (porFecha[h.fecha] ??= []).push(h));
+  let html = `<div class="barra">
+      <span class="resumen" style="margin:0">${lista.length} hallazgo${lista.length === 1 ? "" : "s"} sin revisar. Al abrir uno, márcalo como revisado para que salga de esta lista.</span>
+      <span class="espacio"></span>
+      <button class="boton principal" data-accion="revisar-todos">Marcar todos como revisados</button>
+    </div>`;
+  for (const [fecha, grupo] of Object.entries(porFecha)) {
+    html += `<div class="dia-titulo">${esc(fechaLarga(fecha))}</div>`;
+    html += grupo.map(h => tarjeta(h, { mostrarFecha: false })).join("");
+  }
+  return html;
+}
+
+function vistaAnteriores() {
+  if (!D.dias.length) return vacio("Sin datos", "Todavía no hay días procesados.");
+  const segmento = ["todas", "alta", "media", "baja"].map(r =>
+    `<button class="${estado.prioridad === r ? "activo" : ""}" data-accion="prioridad" data-valor="${r}">${r === "todas" ? "Todas" : r[0].toUpperCase() + r.slice(1)}</button>`).join("");
+  const areas = [...new Set(D.hallazgos.flatMap(h => A(h).areas || []))].sort();
+  // La barra se dibuja una vez; al escribir en la búsqueda solo se actualiza #resultados.
+  return `
+    <div class="barra">
+      <input type="search" id="buscar-anteriores" placeholder="Buscar en los hallazgos de todos los días…" value="${esc(estado.busquedaAnteriores)}">
+      <div class="segmento" title="Prioridad">${segmento}</div>
+      <select id="area-anteriores">
+        <option value="">Todas las áreas</option>
+        ${areas.map(a => `<option ${a === estado.area ? "selected" : ""}>${esc(a)}</option>`).join("")}
+      </select>
+      <button class="boton ${estado.soloDestacados ? "principal" : ""}" data-accion="solo-destacados">★ Solo destacados</button>
+    </div>
+    <div id="resultados">${resultadosAnteriores()}</div>`;
+}
+
+function resultadosAnteriores() {
+  const q = normalizar(estado.busquedaAnteriores);
+  const buscando = q.length > 0;
+
+  // Con búsqueda o con un área elegida se muestran todos los días.
+  const todosLosDias = buscando || !!estado.area;
+  const hallados = porPrioridad(D.hallazgos.filter(h =>
+    (todosLosDias || h.fecha === estado.dia) &&
+    (estado.prioridad === "todas" || A(h).prioridad === estado.prioridad) &&
+    (!estado.area || (A(h).areas || []).includes(estado.area)) &&
+    (!estado.soloDestacados || destacados.has(h.id)) &&
+    (!buscando || normalizar(h.titulo + " " + h.dependencia + " " + (A(h).resumen || "")).includes(q))
+  ));
+
+  const dias = D.dias.map(d => `
+    <button class="${!todosLosDias && d.fecha === estado.dia ? "activo" : ""}" data-accion="dia" data-fecha="${d.fecha}">
+      <span>${esc(fechaCorta(d.fecha))}</span><small>${d.total_hallazgos} / ${d.total_publicaciones}</small>
+    </button>`).join("");
+
+  const titulo = todosLosDias
+    ? `Resultados en todos los días${estado.area ? " · " + esc(estado.area) : ""}`
+    : esc(fechaLarga(estado.dia));
+
+  const cuerpo = hallados.length
+    ? hallados.map(h => tarjeta(h, { mostrarFecha: todosLosDias })).join("")
+    : vacio("Sin hallazgos", todosLosDias ? "Ningún hallazgo coincide con la búsqueda o el área." : "Ese día no hubo publicaciones que coincidieran con los filtros.");
+
+  return `
+    <div class="dos-columnas">
+      <div class="lista-dias" aria-label="Días">${dias}</div>
+      <div>
+        <div class="dia-titulo" style="margin-top:0">${titulo}</div>
+        <p class="resumen">${hallados.length} hallazgo${hallados.length === 1 ? "" : "s"}, ordenados por prioridad. En la lista de días, el número indica hallazgos / publicaciones.</p>
+        ${cuerpo}
+      </div>
+    </div>`;
+}
+
+function vistaTodas() {
+  const dependencias = [...new Set(D.publicaciones.map(p => p.d).filter(Boolean))].sort();
+  return `
+    <div class="barra">
+      <input type="search" id="buscar-todas" placeholder="Buscar en títulos y dependencias…" value="${esc(estado.busqueda)}">
+      <select id="fecha-todas">
+        <option value="">Todas las fechas</option>
+        ${D.dias.map(d => `<option value="${d.fecha}" ${d.fecha === estado.fechaTodas ? "selected" : ""}>${esc(fechaCorta(d.fecha))}</option>`).join("")}
+      </select>
+      <select id="dependencia-todas">
+        <option value="">Todas las dependencias</option>
+        ${dependencias.map(d => `<option ${d === estado.dependenciaTodas ? "selected" : ""}>${esc(d)}</option>`).join("")}
+      </select>
+    </div>
+    <div id="resultados">${resultadosTodas()}</div>`;
+}
+
+function resultadosTodas() {
+  const q = normalizar(estado.busqueda);
+  const filtradas = D.publicaciones.filter(p =>
+    (!estado.fechaTodas || p.f === estado.fechaTodas) &&
+    (!estado.dependenciaTodas || p.d === estado.dependenciaTodas) &&
+    (!q || normalizar(p.t + " " + p.d + " " + p.o).includes(q))
+  );
+  const visibles = filtradas.slice(0, estado.limiteTodas);
+
+  const filas = visibles.map(p => `
+    <tr>
+      <td class="fecha">${esc(fechaCorta(p.f))}</td>
+      <td class="dep">${esc(p.d || p.o)}</td>
+      <td>${idsHallazgos.has(p.id) ? `<span class="insignia ${A(D.hallazgos.find(h => h.id === p.id)).prioridad}" style="margin-right:6px">HALLAZGO</span>` : ""}
+        <a href="${SIDOF}/notas/${p.id}" target="_blank" rel="noopener">${esc(p.t)}</a></td>
+    </tr>`).join("");
+
+  return `
+    <p class="resumen">${filtradas.length} publicaciones. Sirve para revisar lo que el filtro <em>no</em> marcó: si encuentras algo relevante, agrega la palabra a <code>config.yaml</code>.</p>
+    ${filtradas.length ? `<table><thead><tr><th>Fecha</th><th class="dep">Dependencia</th><th>Título</th></tr></thead><tbody>${filas}</tbody></table>` : vacio("Sin resultados", "Prueba con otra búsqueda.")}
+    ${filtradas.length > visibles.length ? `<div class="barra" style="justify-content:center;margin-top:14px"><button class="boton" data-accion="mas">Mostrar más (${filtradas.length - visibles.length} restantes)</button></div>` : ""}`;
+}
+
+function vistaFiltros() {
+  const c = D.config || {};
+  const lista = xs => `<ul>${(xs || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  return `
+    <div class="filtros">
+      <section><h3>Palabras clave</h3><p>Si aparecen en el título → relevancia <b>alta</b>.</p>${lista(c.palabras_clave)}
+        ${(c.palabras_solo_del_sector || []).length ? `<p>Solo si la publica una dependencia del sector:</p>${lista(c.palabras_solo_del_sector)}` : ""}</section>
+      <section><h3>Dependencias</h3><p>Si publica una de estas → relevancia <b>media</b>.</p>${lista(c.dependencias)}</section>
+      <section><h3>Excluir</h3><p>Publicaciones rutinarias que no se muestran (si no traen palabra clave).</p>${lista(c.excluir)}</section>
+    </div>
+    <p class="nota">Para cambiar los filtros edita <code>config.yaml</code> y vuelve a correr el monitor con <code>--forzar</code>.
+    Los hallazgos de días anteriores se calcularon con los filtros que había en ese momento.</p>`;
+}
+
+const VISTAS = { resumen: vistaResumen, nuevos: vistaNuevos, anteriores: vistaAnteriores, todas: vistaTodas, filtros: vistaFiltros };
+
+function pintar() {
+  pintarCifras();
+  document.querySelectorAll("#pestanas button").forEach(b => b.classList.toggle("activo", b.dataset.vista === estado.vista));
+  document.getElementById("vista").innerHTML = VISTAS[estado.vista]();
+}
+
+// ---------------------------------------------------------------------------
+// Eventos
+// ---------------------------------------------------------------------------
+document.getElementById("pestanas").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  estado.vista = b.dataset.vista;
+  location.hash = estado.vista;
+  pintar();
+});
+
+document.getElementById("vista").addEventListener("click", e => {
+  const b = e.target.closest("[data-accion]");
+  if (!b) return;
+  const id = b.dataset.id;
+  switch (b.dataset.accion) {
+    case "revisar":
+      revisados.has(id) ? revisados.delete(id) : revisados.add(id);
+      guardarConjunto("dof.revisados", revisados);
+      break;
+    case "revisar-todos":
+      nuevos().forEach(h => revisados.add(h.id));
+      guardarConjunto("dof.revisados", revisados);
+      break;
+    case "destacar":
+      destacados.has(id) ? destacados.delete(id) : destacados.add(id);
+      guardarConjunto("dof.destacados", destacados);
+      break;
+    case "dia":
+      estado.dia = b.dataset.fecha;
+      estado.busquedaAnteriores = "";
+      estado.area = "";
+      break;
+    case "prioridad":
+      estado.prioridad = b.dataset.valor;
+      break;
+    case "ir-area":
+      estado.area = b.dataset.area;
+      estado.prioridad = "todas";
+      estado.busquedaAnteriores = "";
+      estado.vista = "anteriores";
+      location.hash = "anteriores";
+      break;
+    case "solo-destacados":
+      estado.soloDestacados = !estado.soloDestacados;
+      break;
+    case "mas":
+      estado.limiteTodas += 100;
+      break;
+  }
+  pintar();
+});
+
+// Al escribir en una búsqueda solo se redibujan los resultados (el campo no se toca).
+document.getElementById("vista").addEventListener("input", e => {
+  const campos = { "buscar-anteriores": "busquedaAnteriores", "buscar-todas": "busqueda" };
+  if (!(e.target.id in campos)) return;
+  estado[campos[e.target.id]] = e.target.value;
+  estado.limiteTodas = 100;
+  document.getElementById("resultados").innerHTML =
+    estado.vista === "todas" ? resultadosTodas() : resultadosAnteriores();
+});
+
+document.getElementById("vista").addEventListener("change", e => {
+  if (e.target.id === "fecha-todas") estado.fechaTodas = e.target.value;
+  else if (e.target.id === "dependencia-todas") estado.dependenciaTodas = e.target.value;
+  else if (e.target.id === "area-anteriores") estado.area = e.target.value;
+  else if (e.target.id === "dia-resumen") estado.diaResumen = e.target.value;
+  else return;
+  estado.limiteTodas = 100;
+  pintar();
+});
+
+// Abrir directamente una pestaña con #anteriores, #todas, etc.
+if (location.hash.slice(1) in VISTAS) estado.vista = location.hash.slice(1);
+pintar();
+</script>
+</body>
+</html>

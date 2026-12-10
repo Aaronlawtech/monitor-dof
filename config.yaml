@@ -1,0 +1,72 @@
+# Configuración del Monitor DOF
+# ---------------------------------------------------------------------------
+# Puedes editar estas listas sin tocar el código.
+# Las comparaciones ignoran mayúsculas y acentos ("Mexico" = "México")
+# y buscan la frase completa (así "IFC" no coincide dentro de otra palabra).
+
+# Dependencias que nos interesan. SIDOF las escribe en MAYÚSCULAS y sin acentos,
+# p. ej. "SECRETARIA DE HACIENDA Y CREDITO PUBLICO". Los alias cubren variantes.
+dependencias:
+  - nombre: SHCP
+    alias: ["Secretaria de Hacienda y Credito Publico"]
+  - nombre: CNBV
+    alias: ["Comision Nacional Bancaria y de Valores"]
+  - nombre: Banco de México
+    alias: []
+  - nombre: CONDUSEF
+    alias: ["Comision Nacional para la Proteccion y Defensa de los Usuarios de Servicios Financieros"]
+  - nombre: CNSF
+    alias: ["Comision Nacional de Seguros y Fianzas"]
+  - nombre: CONSAR
+    alias: ["Comision Nacional del Sistema de Ahorro para el Retiro"]
+  - nombre: SAT
+    alias: ["Servicio de Administracion Tributaria"]
+  - nombre: UIF
+    alias: ["Unidad de Inteligencia Financiera"]
+
+# Palabras o frases que, si aparecen en el título, marcan la publicación
+# como relevancia ALTA (sin importar qué dependencia la publique).
+palabras_clave:
+  - tecnología financiera
+  - Ley Fintech
+  - fondos de pago electrónico
+  - IFPE
+  - IFC
+  - financiamiento colectivo
+  - activos virtuales
+  - disposiciones de carácter general
+  - prevención de operaciones con recursos de procedencia ilícita
+  - pagos digitales
+  - institución de banca múltiple
+
+# Palabras que solo cuentan si la publicación viene de una dependencia de la lista
+# de arriba (SHCP, CNBV, Banxico...). Así una circular de otra secretaría no es hallazgo.
+palabras_solo_del_sector:
+  - circular
+
+# Publicaciones rutinarias de las dependencias de arriba que NO queremos ver
+# (solo se descartan si el título no trae ninguna palabra clave).
+excluir:
+  - Tipo de cambio para solventar obligaciones denominadas en moneda extranjera
+  - Tasas de interés interbancarias de equilibrio
+  - Tasa de interés interbancaria de equilibrio
+  - estímulos fiscales aplicables a la enajenación de gasolinas
+  - los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios
+
+# Análisis de cada hallazgo (prioridad, áreas, resumen, oportunidades).
+# Sin clave de API se usa solo el análisis por reglas (gratis).
+analisis:
+  # Segundos de espera entre descargas del texto completo (para no saturar SIDOF).
+  pausa_segundos: 2
+  # Para quién se analiza: orienta las "áreas de oportunidad" y la acción sugerida.
+  perspectiva: >
+    Área de cumplimiento regulatorio y legal de una entidad financiera o fintech en México
+    (IFPE, IFC, bancos, SOFOM; PLD). Identificar a quién aplica cada publicación, qué
+    obligaciones crea o modifica, qué plazos corren, qué riesgos de cumplimiento implica
+    y qué acciones internas conviene tomar.
+  ia:
+    # Solo funciona si existe la variable de entorno ANTHROPIC_API_KEY (en GitHub: un Secret).
+    activo: true
+    modelo: claude-opus-5-5
+    # Límite de caracteres del texto que se envía (unos 30 mil tokens). Si se recorta, queda registrado.
+    max_caracteres: 120000

@@ -1,0 +1,21 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Archivos locales que no forman parte del proyecto
+*.log
+config.local.yaml
+
+# Por si algún día se guarda una clave o un acceso directo en la carpeta: nunca se suben
+.env
+.env.*
+*.pem
+*.key
+*.lnk
+
+# Notas internas para Claude Code (contexto personal, no son parte del proyecto)
+CLAUDE.md
+
+# HTML guardados para pruebas (solo en la raíz; docs/index.html sí se sube)
+/*.html

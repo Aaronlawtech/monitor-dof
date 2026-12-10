@@ -1,0 +1,1467 @@
+{
+  "fecha": "2026-12-03",
+  "generado": "2026-12-09T19:46:59",
+  "total_publicaciones": 140,
+  "total_hallazgos": 2,
+  "resumen_dia": {
+    "conteo_prioridad": {
+      "alta": 0,
+      "media": 0,
+      "baja": 2
+    },
+    "fuente": "reglas",
+    "resumen": "2 hallazgos: 2 de prioridad baja. Ninguno parece de alta o media importancia: lo marcado es rutinario o ajeno al sector.",
+    "puntos_clave": []
+  },
+  "hallazgos": [
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Modificaciones y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro.",
+      "id": "5806451",
+      "url": "https://sidof.segob.gob.mx/notas/5806451",
+      "relevancia": "alta",
+      "motivos": [
+        "palabra clave: \"disposiciones de carácter general\"",
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Otro",
+        "areas": [
+          "Ahorro para el retiro"
+        ],
+        "prioridad": "baja",
+        "justificacion": "Clasificación automática por reglas: otro: normalmente de alcance individual."
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta de Casa de Moneda de México.",
+      "id": "5806452",
+      "url": "https://sidof.segob.gob.mx/notas/5806452",
+      "relevancia": "media",
+      "motivos": [
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Aviso",
+        "areas": [
+          "Otro"
+        ],
+        "prioridad": "baja",
+        "justificacion": "Clasificación automática por reglas: no se identificó un área financiera en el título."
+      }
+    }
+  ],
+  "publicaciones": [
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE GOBERNACION",
+      "titulo": "Convenio de Coordinación que celebran la Secretaría de Gobernación y el Estado de Tabasco, para promover la adopción, el uso y la certificación de la Clave Única de Registro de Población (CURP), entre las personas usuarias de la ATD Tabasco.",
+      "id": "5806447",
+      "url": "https://sidof.segob.gob.mx/notas/5806447"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE GOBERNACION",
+      "titulo": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Pablo Santiago Velasco y firmantes de la agrupación denominada Ministerio Apostólico Avance Misionero Huaxolotipac.",
+      "id": "5806448",
+      "url": "https://sidof.segob.gob.mx/notas/5806448"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE GOBERNACION",
+      "titulo": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Arturo Eusebio Melchor Aguilera y firmantes de la agrupación denominada Iglesia Casa de Misericordia Betesda.",
+      "id": "5806449",
+      "url": "https://sidof.segob.gob.mx/notas/5806449"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Modificaciones y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro.",
+      "id": "5806451",
+      "url": "https://sidof.segob.gob.mx/notas/5806451"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta de Casa de Moneda de México.",
+      "id": "5806452",
+      "url": "https://sidof.segob.gob.mx/notas/5806452"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ENERGIA",
+      "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta de la Secretaría de Energía.",
+      "id": "5806454",
+      "url": "https://sidof.segob.gob.mx/notas/5806454"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
+      "titulo": "Acuerdo por el que se emite la Política Aeronáutica Mexicana.",
+      "id": "5806456",
+      "url": "https://sidof.segob.gob.mx/notas/5806456"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE SALUD",
+      "titulo": "Acuerdo por el que se habilitan días y horas para las unidades administrativas que se indican, a efecto de que lleven a cabo procedimientos de contratación en materia de adquisiciones, arrendamientos y servicios, así como para la ejecución y formalización de los actos e instrumentos jurídicos correspondientes.",
+      "id": "5806458",
+      "url": "https://sidof.segob.gob.mx/notas/5806458"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
+      "titulo": "Disposiciones sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación en los sectores de servicios, comercio, centros de trabajo análogos, y en establecimientos industriales, cuando lo permita la naturaleza del trabajo.",
+      "id": "5806460",
+      "url": "https://sidof.segob.gob.mx/notas/5806460"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Convenio de Colaboración y Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, el Instituto Nacional del Suelo Sustentable, el Estado de Guanajuato y los municipios de Celaya, Cortazar, Irapuato y Villagrán, para la elaboración de los Estudios de Ordenamiento Territorial y Gestión del Suelo en el entorno de las estaciones de trenes, los cuales corresponden a la estación de infraestructura ferroviaria de Querétaro-Irapuato.",
+      "id": "5806462",
+      "url": "https://sidof.segob.gob.mx/notas/5806462"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Convenio de Colaboración y Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, el Instituto Nacional del Suelo Sustentable, el Estado de México y los municipios de Coyotepec, Huehuetoca, Tecámac y Temascalapa, para la elaboración de los Estudios de Ordenamiento Territorial y Gestión del Suelo en el entorno de las estaciones de trenes, los cuales corresponden a la estación de infraestructura ferroviaria de AIFA-Pachuca y Ciudad de México- Querétaro.",
+      "id": "5806463",
+      "url": "https://sidof.segob.gob.mx/notas/5806463"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806465",
+      "url": "https://sidof.segob.gob.mx/notas/5806465"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Sinaloa, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806466",
+      "url": "https://sidof.segob.gob.mx/notas/5806466"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Sonora, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806467",
+      "url": "https://sidof.segob.gob.mx/notas/5806467"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Tabasco, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806468",
+      "url": "https://sidof.segob.gob.mx/notas/5806468"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Tlaxcala, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806469",
+      "url": "https://sidof.segob.gob.mx/notas/5806469"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Yucatán, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5806470",
+      "url": "https://sidof.segob.gob.mx/notas/5806470"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "TALLERES GRAFICOS DE MEXICO",
+      "titulo": "Aviso por el que se da a conocer la dirección electrónica en donde podrá ser consultado el Código de Conducta de Talleres Gráficos de México.",
+      "id": "5806472",
+      "url": "https://sidof.segob.gob.mx/notas/5806472"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER JUDICIAL",
+      "dependencia": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "titulo": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 3/2026, así como los Votos Particulares de las señoras Ministras Sara Irene Herrerías Guerra y Lenia Batres Guadarrama.",
+      "id": "5806474",
+      "url": "https://sidof.segob.gob.mx/notas/5806474"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "id": "5806478",
+      "url": "https://sidof.segob.gob.mx/notas/5806478"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasas de interés interbancarias de equilibrio.",
+      "id": "5806477",
+      "url": "https://sidof.segob.gob.mx/notas/5806477"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "id": "5806476",
+      "url": "https://sidof.segob.gob.mx/notas/5806476"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "INSTITUTO NACIONAL ELECTORAL",
+      "titulo": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se aprueban las bases para la implementación del Sistema de Contabilidad en Línea y se establecen las consideraciones para su puesta en operación.",
+      "id": "5806480",
+      "url": "https://sidof.segob.gob.mx/notas/5806480"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "TRIBUNAL SUPERIOR AGRARIO",
+      "titulo": "Acuerdo General número 20/2026 que emite el H. Pleno del Tribunal Superior Agrario, por el que se modifica la competencia territorial de los Tribunales Unitarios Agrarios de los Distritos 33, 37, 46 y 47.",
+      "id": "5806483",
+      "url": "https://sidof.segob.gob.mx/notas/5806483"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "AGUAS DE SALTILLO, S.A. DE C.V. - REF:583141",
+      "id": "5806581",
+      "url": "https://sidof.segob.gob.mx/notas/5806581"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "TECNOLOGICO DE ESTUDIOS SUPERIORES DE JILOTEPEC - REF:583190",
+      "id": "5806582",
+      "url": "https://sidof.segob.gob.mx/notas/5806582"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583220",
+      "id": "5806583",
+      "url": "https://sidof.segob.gob.mx/notas/5806583"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "FISCALIA GENERAL DE LA REPUBLICA - REF:583101",
+      "id": "5806584",
+      "url": "https://sidof.segob.gob.mx/notas/5806584"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "086ZJ1 - UNIVERSIDAD JUAREZ AUTONOMA DE TABASCO - REF:583253",
+      "id": "5806585",
+      "url": "https://sidof.segob.gob.mx/notas/5806585"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "universidad tecnologica del norte de aguascalientes - REF:583098",
+      "id": "5806586",
+      "url": "https://sidof.segob.gob.mx/notas/5806586"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "007HZK - AEROLINEA DEL ESTADO MEXICANO, S.A. DE C.V. - REF:583120",
+      "id": "5806587",
+      "url": "https://sidof.segob.gob.mx/notas/5806587"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "H. CAMARA DE DIPUTADOS - REF:583210",
+      "id": "5806588",
+      "url": "https://sidof.segob.gob.mx/notas/5806588"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "012NCK - INSTITUTO NACIONAL DE NEUROLOGIA Y NEUROCIRUGIA MANUEL VELASCO SUAREZ - REF:583115",
+      "id": "5806589",
+      "url": "https://sidof.segob.gob.mx/notas/5806589"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "gobierno del estado de baja california - REF:582942",
+      "id": "5806590",
+      "url": "https://sidof.segob.gob.mx/notas/5806590"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583236",
+      "id": "5806591",
+      "url": "https://sidof.segob.gob.mx/notas/5806591"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE DESARROLLO URBANO, OBRAS PUBLICAS Y ORDENAMIENTO TERRITORIAL DEL ESTADO DE GUERRERO - REF:583197",
+      "id": "5806592",
+      "url": "https://sidof.segob.gob.mx/notas/5806592"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE LA DEFENSA NACIONAL - REF:583132",
+      "id": "5806598",
+      "url": "https://sidof.segob.gob.mx/notas/5806598"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS - REF:583185",
+      "id": "5806599",
+      "url": "https://sidof.segob.gob.mx/notas/5806599"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583245",
+      "id": "5806510",
+      "url": "https://sidof.segob.gob.mx/notas/5806510"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583244",
+      "id": "5806511",
+      "url": "https://sidof.segob.gob.mx/notas/5806511"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583217",
+      "id": "5806512",
+      "url": "https://sidof.segob.gob.mx/notas/5806512"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES - REF:583191",
+      "id": "5806549",
+      "url": "https://sidof.segob.gob.mx/notas/5806549"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "AGUAS DE SALTILLO, S.A. DE C.V. - REF:583184",
+      "id": "5806550",
+      "url": "https://sidof.segob.gob.mx/notas/5806550"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583200",
+      "id": "5806551",
+      "url": "https://sidof.segob.gob.mx/notas/5806551"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "013J2P - ADMINISTRACION DEL SISTEMA PORTUARIO NACIONAL DOS BOCAS, S.A. DE C.V. - REF:583180",
+      "id": "5806552",
+      "url": "https://sidof.segob.gob.mx/notas/5806552"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583247",
+      "id": "5806553",
+      "url": "https://sidof.segob.gob.mx/notas/5806553"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583225",
+      "id": "5806554",
+      "url": "https://sidof.segob.gob.mx/notas/5806554"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "V012M7F - INSTITUTO NACIONAL DE PSIQUIATRIA RAMON DE LA FUENTE MUÑIZ - REF:583214",
+      "id": "5806555",
+      "url": "https://sidof.segob.gob.mx/notas/5806555"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583219",
+      "id": "5806556",
+      "url": "https://sidof.segob.gob.mx/notas/5806556"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583206",
+      "id": "5806557",
+      "url": "https://sidof.segob.gob.mx/notas/5806557"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "H. CAMARA DE DIPUTADOS - REF:583207",
+      "id": "5806558",
+      "url": "https://sidof.segob.gob.mx/notas/5806558"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "ORGANO DE ADMINISTRACION JUDICIAL - REF:583218",
+      "id": "5806559",
+      "url": "https://sidof.segob.gob.mx/notas/5806559"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SERVICIOS EDUCATIVOS DEL ESTADO DE CHIHUAHUA - REF:583119",
+      "id": "5806560",
+      "url": "https://sidof.segob.gob.mx/notas/5806560"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO DE SERVICIOS DESCENTRALIZADOS DE SALUD PUBLICA DEL ESTADO DE CAMPECHE - REF:583212",
+      "id": "5806561",
+      "url": "https://sidof.segob.gob.mx/notas/5806561"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583215",
+      "id": "5806562",
+      "url": "https://sidof.segob.gob.mx/notas/5806562"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "007H0C - GRUPO AEROPORTUARIO, FERROVIARIO, DE SERVICIOS AUXILIARES Y CONEXOS, OLMECA-MAYA-MEXICA, S.A. DE C.V. - REF:583114",
+      "id": "5806563",
+      "url": "https://sidof.segob.gob.mx/notas/5806563"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583235",
+      "id": "5806564",
+      "url": "https://sidof.segob.gob.mx/notas/5806564"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "AEROPUERTO INTERNACIONAL DE LA CIUDAD DE MEXICO, S.A. DE C.V. - REF:583179",
+      "id": "5806565",
+      "url": "https://sidof.segob.gob.mx/notas/5806565"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE LA DEFENSA NACIONAL - REF:583128",
+      "id": "5806566",
+      "url": "https://sidof.segob.gob.mx/notas/5806566"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583239",
+      "id": "5806567",
+      "url": "https://sidof.segob.gob.mx/notas/5806567"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:583208",
+      "id": "5806568",
+      "url": "https://sidof.segob.gob.mx/notas/5806568"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583202",
+      "id": "5806569",
+      "url": "https://sidof.segob.gob.mx/notas/5806569"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583136",
+      "id": "5806533",
+      "url": "https://sidof.segob.gob.mx/notas/5806533"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "PETROLEOS MEXICANOS - REF:583198",
+      "id": "5806534",
+      "url": "https://sidof.segob.gob.mx/notas/5806534"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "013J2V - ADMINISTRACION DEL SISTEMA PORTUARIO NACIONAL PUERTO VALLARTA, S.A. DE C.V. - REF:583256",
+      "id": "5806593",
+      "url": "https://sidof.segob.gob.mx/notas/5806593"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "OFICIALIA MAYOR DE GOBIERNO DEL ESTADO DE TLAXCALA - REF:583230",
+      "id": "5806594",
+      "url": "https://sidof.segob.gob.mx/notas/5806594"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583248",
+      "id": "5806595",
+      "url": "https://sidof.segob.gob.mx/notas/5806595"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "CAMINOS Y PUENTES FEDERALES DE INGRESOS Y SERVICIOS CONEXOS - REF:583251",
+      "id": "5806596",
+      "url": "https://sidof.segob.gob.mx/notas/5806596"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "PETROLEOS MEXICANOS - REF:583213",
+      "id": "5806597",
+      "url": "https://sidof.segob.gob.mx/notas/5806597"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "006G2T - CASA DE MONEDA DE MEXICO - REF:583254",
+      "id": "5806531",
+      "url": "https://sidof.segob.gob.mx/notas/5806531"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "PODER EJECUTIVO DEL ESTADO DE CAMPECHE - REF:583122",
+      "id": "5806532",
+      "url": "https://sidof.segob.gob.mx/notas/5806532"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "CAMINOS Y PUENTES FEDERALES DE INGRESOS Y SERVICIOS CONEXOS - REF:583249",
+      "id": "5806513",
+      "url": "https://sidof.segob.gob.mx/notas/5806513"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES - REF:583192",
+      "id": "5806514",
+      "url": "https://sidof.segob.gob.mx/notas/5806514"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "007H0M - TREN MAYA, S.A. DE C.V. - REF:583171",
+      "id": "5806515",
+      "url": "https://sidof.segob.gob.mx/notas/5806515"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583224",
+      "id": "5806516",
+      "url": "https://sidof.segob.gob.mx/notas/5806516"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "007H0M - TREN MAYA, S.A. DE C.V. - REF:583176",
+      "id": "5806517",
+      "url": "https://sidof.segob.gob.mx/notas/5806517"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583231",
+      "id": "5806518",
+      "url": "https://sidof.segob.gob.mx/notas/5806518"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO NACIONAL ELECTORAL - REF:583186",
+      "id": "5806519",
+      "url": "https://sidof.segob.gob.mx/notas/5806519"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "074092 - UNIVERSIDAD INTERCULTURAL DEL ESTADO DE MEXICO - REF:583196",
+      "id": "5806520",
+      "url": "https://sidof.segob.gob.mx/notas/5806520"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583199",
+      "id": "5806521",
+      "url": "https://sidof.segob.gob.mx/notas/5806521"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "AUDITORIA SUPERIOR DE LA FEDERACION - REF:583252",
+      "id": "5806522",
+      "url": "https://sidof.segob.gob.mx/notas/5806522"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "073028 - UNIVERSIDAD TECNOLOGICA DE JALISCO - REF:582852",
+      "id": "5806523",
+      "url": "https://sidof.segob.gob.mx/notas/5806523"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583227",
+      "id": "5806524",
+      "url": "https://sidof.segob.gob.mx/notas/5806524"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583233",
+      "id": "5806525",
+      "url": "https://sidof.segob.gob.mx/notas/5806525"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA - REF:583187",
+      "id": "5806526",
+      "url": "https://sidof.segob.gob.mx/notas/5806526"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "UNIVERSIDAD TECNOLOGICA DE LA HUASTECA HIDALGUENSE - REF:583194",
+      "id": "5806527",
+      "url": "https://sidof.segob.gob.mx/notas/5806527"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:583211",
+      "id": "5806528",
+      "url": "https://sidof.segob.gob.mx/notas/5806528"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583243",
+      "id": "5806529",
+      "url": "https://sidof.segob.gob.mx/notas/5806529"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "GOBIERNO DEL ESTADO DE CHIHUAHUA - REF:583112",
+      "id": "5806530",
+      "url": "https://sidof.segob.gob.mx/notas/5806530"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "AEROPUERTO INTERNACIONAL DE LA CIUDAD DE MEXICO S.A. DE C.V. - REF:583154",
+      "id": "5806535",
+      "url": "https://sidof.segob.gob.mx/notas/5806535"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583222",
+      "id": "5806536",
+      "url": "https://sidof.segob.gob.mx/notas/5806536"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583241",
+      "id": "5806537",
+      "url": "https://sidof.segob.gob.mx/notas/5806537"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583201",
+      "id": "5806538",
+      "url": "https://sidof.segob.gob.mx/notas/5806538"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "CENTRO DE INVESTIGACION EN QUIMICA APLICADA - REF:583255",
+      "id": "5806539",
+      "url": "https://sidof.segob.gob.mx/notas/5806539"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "CFE COORDINACION REGIONAL DE PRODUCCION NOROESTE - REF:583178",
+      "id": "5806540",
+      "url": "https://sidof.segob.gob.mx/notas/5806540"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583193",
+      "id": "5806541",
+      "url": "https://sidof.segob.gob.mx/notas/5806541"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "007H0C - GRUPO AEROPORTUARIO, FERROVIARIO, DE SERVICIOS AUXILIARES Y CONEXOS, OLMECA-MAYA-MEXICA, S.A. DE C.V. - REF:583109",
+      "id": "5806542",
+      "url": "https://sidof.segob.gob.mx/notas/5806542"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "GOBIERNO DEL ESTADO DE CHIHUAHUA - REF:583113",
+      "id": "5806543",
+      "url": "https://sidof.segob.gob.mx/notas/5806543"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583209",
+      "id": "5806544",
+      "url": "https://sidof.segob.gob.mx/notas/5806544"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "069004 - COLEGIO DE BACHILLERES DEL ESTADO DE DURANGO - REF:583117",
+      "id": "5806545",
+      "url": "https://sidof.segob.gob.mx/notas/5806545"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "GOBIERNO DEL ESTADO DE OAXACA - REF:583242",
+      "id": "5806546",
+      "url": "https://sidof.segob.gob.mx/notas/5806546"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "UNIVERSIDAD TECNOLOGICA DE TULA-TEPEJI - REF:583181",
+      "id": "5806547",
+      "url": "https://sidof.segob.gob.mx/notas/5806547"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "CAMINOS Y PUENTES FEDERALES DE INGRESOS Y SERVICIOS CONEXOS - REF:583250",
+      "id": "5806548",
+      "url": "https://sidof.segob.gob.mx/notas/5806548"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583234",
+      "id": "5806570",
+      "url": "https://sidof.segob.gob.mx/notas/5806570"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "UNIVERSIDAD AUTONOMA DE NUEVO LEON - REF:583099",
+      "id": "5806571",
+      "url": "https://sidof.segob.gob.mx/notas/5806571"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583216",
+      "id": "5806572",
+      "url": "https://sidof.segob.gob.mx/notas/5806572"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583221",
+      "id": "5806573",
+      "url": "https://sidof.segob.gob.mx/notas/5806573"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "OFICIALIA MAYOR DE GOBIERNO DEL ESTADO DE BAJA CALIFORNIA - REF:583107",
+      "id": "5806574",
+      "url": "https://sidof.segob.gob.mx/notas/5806574"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SECRETARIA DE EDUCACION - REF:583182",
+      "id": "5806575",
+      "url": "https://sidof.segob.gob.mx/notas/5806575"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO DE HIDALGO - REF:583188",
+      "id": "5806576",
+      "url": "https://sidof.segob.gob.mx/notas/5806576"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "073028 - UNIVERSIDAD TECNOLOGICA DE JALISCO - REF:582863",
+      "id": "5806577",
+      "url": "https://sidof.segob.gob.mx/notas/5806577"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "COMISION NACIONAL DE LOS DERECHOS HUMANOS - REF:583203",
+      "id": "5806578",
+      "url": "https://sidof.segob.gob.mx/notas/5806578"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "082V73 - UNIVERSIDAD DE QUINTANA ROO - REF:583177",
+      "id": "5806579",
+      "url": "https://sidof.segob.gob.mx/notas/5806579"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "dependencia": "AVISOS",
+      "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583238",
+      "id": "5806580",
+      "url": "https://sidof.segob.gob.mx/notas/5806580"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582826",
+      "id": "5806484",
+      "url": "https://sidof.segob.gob.mx/notas/5806484"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582132",
+      "id": "5806509",
+      "url": "https://sidof.segob.gob.mx/notas/5806509"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582960",
+      "id": "5806486",
+      "url": "https://sidof.segob.gob.mx/notas/5806486"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583126",
+      "id": "5806487",
+      "url": "https://sidof.segob.gob.mx/notas/5806487"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582242",
+      "id": "5806488",
+      "url": "https://sidof.segob.gob.mx/notas/5806488"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583137",
+      "id": "5806489",
+      "url": "https://sidof.segob.gob.mx/notas/5806489"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582930",
+      "id": "5806490",
+      "url": "https://sidof.segob.gob.mx/notas/5806490"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583127",
+      "id": "5806491",
+      "url": "https://sidof.segob.gob.mx/notas/5806491"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582286",
+      "id": "5806492",
+      "url": "https://sidof.segob.gob.mx/notas/5806492"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582566",
+      "id": "5806493",
+      "url": "https://sidof.segob.gob.mx/notas/5806493"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582652",
+      "id": "5806494",
+      "url": "https://sidof.segob.gob.mx/notas/5806494"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582186",
+      "id": "5806495",
+      "url": "https://sidof.segob.gob.mx/notas/5806495"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582224",
+      "id": "5806496",
+      "url": "https://sidof.segob.gob.mx/notas/5806496"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:581709",
+      "id": "5806497",
+      "url": "https://sidof.segob.gob.mx/notas/5806497"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001200",
+      "id": "5806498",
+      "url": "https://sidof.segob.gob.mx/notas/5806498"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582450",
+      "id": "5806499",
+      "url": "https://sidof.segob.gob.mx/notas/5806499"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583116",
+      "id": "5806500",
+      "url": "https://sidof.segob.gob.mx/notas/5806500"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582810",
+      "id": "5806501",
+      "url": "https://sidof.segob.gob.mx/notas/5806501"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583108",
+      "id": "5806502",
+      "url": "https://sidof.segob.gob.mx/notas/5806502"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583110",
+      "id": "5806503",
+      "url": "https://sidof.segob.gob.mx/notas/5806503"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582579",
+      "id": "5806504",
+      "url": "https://sidof.segob.gob.mx/notas/5806504"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582252",
+      "id": "5806505",
+      "url": "https://sidof.segob.gob.mx/notas/5806505"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583139",
+      "id": "5806506",
+      "url": "https://sidof.segob.gob.mx/notas/5806506"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583130",
+      "id": "5806507",
+      "url": "https://sidof.segob.gob.mx/notas/5806507"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582632",
+      "id": "5806508",
+      "url": "https://sidof.segob.gob.mx/notas/5806508"
+    },
+    {
+      "fecha": "2026-12-03",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583111",
+      "id": "5806485",
+      "url": "https://sidof.segob.gob.mx/notas/5806485"
+    }
+  ]
+}
