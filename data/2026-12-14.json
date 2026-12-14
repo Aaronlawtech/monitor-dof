@@ -1,0 +1,687 @@
+{
+  "fecha": "2026-12-14",
+  "generado": "2026-12-14T16:25:10",
+  "total_publicaciones": 57,
+  "total_hallazgos": 4,
+  "resumen_dia": {
+    "conteo_prioridad": {
+      "alta": 1,
+      "media": 2,
+      "baja": 1
+    },
+    "fuente": "reglas",
+    "resumen": "4 hallazgos: 1 de prioridad alta, 2 de prioridad media, 1 de prioridad baja.",
+    "puntos_clave": [
+      "Disposiciones / resolución – SECRETARIA DE HACIENDA Y CREDITO PUBLICO: Resolución por la que se autoriza la constitución de una Empresa de Participación Estatal Mayoritaria denominada Inversión Mixta Puente Nuevo Laredo, S.A. de…",
+      "Acuerdo / lineamientos – COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS: Acuerdo por el que la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros hace del conocimiento del público en general, la…",
+      "Otro – BANCO DE MEXICO: Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP-…"
+    ]
+  },
+  "hallazgos": [
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Resolución por la que se autoriza la constitución de una Empresa de Participación Estatal Mayoritaria denominada Inversión Mixta Puente Nuevo Laredo, S.A. de C.V.",
+      "id": "5807520",
+      "url": "https://sidof.segob.gob.mx/notas/5807520",
+      "relevancia": "media",
+      "motivos": [
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Disposiciones / resolución",
+        "areas": [
+          "Otro"
+        ],
+        "prioridad": "alta",
+        "justificacion": "Clasificación automática por reglas: disposiciones / resolución sobre otro."
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS",
+      "titulo": "Acuerdo por el que la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros hace del conocimiento del público en general, la suspensión de los términos y plazos, así como la atención presencial en la Unidad de Atención a Usuarios Occidente 1, ubicada en el Estado de Baja California, el día 02 de diciembre de 2026.",
+      "id": "5807547",
+      "url": "https://sidof.segob.gob.mx/notas/5807547",
+      "relevancia": "media",
+      "motivos": [
+        "dependencia: CONDUSEF"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Acuerdo / lineamientos",
+        "areas": [
+          "Protección al usuario"
+        ],
+        "prioridad": "media",
+        "justificacion": "Clasificación automática por reglas: acuerdo / lineamientos del sector financiero."
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares).",
+      "id": "5807558",
+      "url": "https://sidof.segob.gob.mx/notas/5807558",
+      "relevancia": "media",
+      "motivos": [
+        "dependencia: Banco de México"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Otro",
+        "areas": [
+          "Banca y crédito",
+          "Pagos y medios de pago"
+        ],
+        "prioridad": "media",
+        "justificacion": "Clasificación automática por reglas: otro del sector financiero."
+      }
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Acuerdo por el que se da a conocer el periodo vacacional del Instituto de Administración y Avalúos de Bienes Nacionales, correspondiente al segundo semestre del 2026.",
+      "id": "5807521",
+      "url": "https://sidof.segob.gob.mx/notas/5807521",
+      "relevancia": "media",
+      "motivos": [
+        "dependencia: SHCP"
+      ],
+      "analisis": {
+        "fuente": "reglas",
+        "tipo_acto": "Acuerdo / lineamientos",
+        "areas": [
+          "Otro"
+        ],
+        "prioridad": "baja",
+        "justificacion": "Clasificación automática por reglas: no se identificó un área financiera en el título."
+      }
+    }
+  ],
+  "publicaciones": [
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE GOBERNACION",
+      "titulo": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Miguel Ángel Acevedo Negrete y firmantes de la agrupación denominada Amigos del Altísimo Ministerio Internacional.",
+      "id": "5807517",
+      "url": "https://sidof.segob.gob.mx/notas/5807517"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE GOBERNACION",
+      "titulo": "Aviso mediante el cual se da a conocer la página electrónica donde se encuentran disponibles los Lineamientos a través de los cuales se establecen los procedimientos para la operación del Subsistema de Separación de las Personas Servidoras Públicas del Servicio Profesional de Carrera en el Centro de Producción de Programas Informativos y Especiales.",
+      "id": "5807518",
+      "url": "https://sidof.segob.gob.mx/notas/5807518"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Resolución por la que se autoriza la constitución de una Empresa de Participación Estatal Mayoritaria denominada Inversión Mixta Puente Nuevo Laredo, S.A. de C.V.",
+      "id": "5807520",
+      "url": "https://sidof.segob.gob.mx/notas/5807520"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "titulo": "Acuerdo por el que se da a conocer el periodo vacacional del Instituto de Administración y Avalúos de Bienes Nacionales, correspondiente al segundo semestre del 2026.",
+      "id": "5807521",
+      "url": "https://sidof.segob.gob.mx/notas/5807521"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE ECONOMIA",
+      "titulo": "Acuerdo por el que se dan a conocer los días del mes de diciembre de 2026 y del año 2027 que no se consideran hábiles para la Secretaría de Economía.",
+      "id": "5807523",
+      "url": "https://sidof.segob.gob.mx/notas/5807523"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION",
+      "titulo": "Acuerdo por el que se dan a conocer los días inhábiles y la suspensión de labores del ejercicio 2027, en el Centro de Investigación en Ciencias de Información Geoespacial, A.C. (CentroGeo).",
+      "id": "5807525",
+      "url": "https://sidof.segob.gob.mx/notas/5807525"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE SALUD",
+      "titulo": "Convenio Específico en materia de transferencia de recursos federales con el carácter de subsidios, para fortalecer la ejecución y desarrollo del programa y proyectos federales de Protección contra Riesgos Sanitarios, así como de la Red Nacional de Laboratorios de Salud Pública, correspondientes al ejercicio fiscal 2026, que celebran la Secretaría de Salud y el Estado de Aguascalientes.",
+      "id": "5807527",
+      "url": "https://sidof.segob.gob.mx/notas/5807527"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.014, con una superficie aproximada de 7,973.28 metros cuadrados, ubicado en el Municipio de Tenosique, Tab.",
+      "id": "5807529",
+      "url": "https://sidof.segob.gob.mx/notas/5807529"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.015, con una superficie aproximada de 62.81 metros cuadrados, ubicado en el Municipio de Tenosique, Tab.",
+      "id": "5807530",
+      "url": "https://sidof.segob.gob.mx/notas/5807530"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.020, con una superficie aproximada de 15.42 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
+      "id": "5807531",
+      "url": "https://sidof.segob.gob.mx/notas/5807531"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "titulo": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.021, con una superficie aproximada de 2,621.18 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
+      "id": "5807532",
+      "url": "https://sidof.segob.gob.mx/notas/5807532"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE TURISMO",
+      "titulo": "Código de Conducta de la Secretaría de Turismo.",
+      "id": "5807534",
+      "url": "https://sidof.segob.gob.mx/notas/5807534"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Nuevo León, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807536",
+      "url": "https://sidof.segob.gob.mx/notas/5807536"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Oaxaca, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807537",
+      "url": "https://sidof.segob.gob.mx/notas/5807537"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Tamaulipas, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807538",
+      "url": "https://sidof.segob.gob.mx/notas/5807538"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Veracruz de Ignacio de la Llave, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807539",
+      "url": "https://sidof.segob.gob.mx/notas/5807539"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "SECRETARIA DE LAS MUJERES",
+      "titulo": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Zacatecas, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, incrementando el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "id": "5807540",
+      "url": "https://sidof.segob.gob.mx/notas/5807540"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+      "titulo": "Acuerdo por el que se actualiza el Programa Institucional del Servicio Postal Mexicano 2026-2030.",
+      "id": "5807542",
+      "url": "https://sidof.segob.gob.mx/notas/5807542"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+      "titulo": "Aviso mediante el cual se informa la publicación de los Proyectos Estratégicos Nacionales para la Homologación de Trámites y Servicios de la Agencia de Transformación Digital y Telecomunicaciones.",
+      "id": "5807543",
+      "url": "https://sidof.segob.gob.mx/notas/5807543"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER EJECUTIVO",
+      "dependencia": "CONSEJO DE SALUBRIDAD GENERAL",
+      "titulo": "Convenio de Coordinación que celebran el Consejo de Salubridad General, la Secretaría de Salud del Estado de Veracruz de Ignacio de la Llave y Servicios de Salud de Veracruz, que tiene por objeto establecer las bases, mecanismos y compromisos para postular a personas candidatas a integrarse al padrón de personas auditoras del Modelo de Certificación y Estandarización de Buenas Prácticas en Atención de Servicios de Salud.",
+      "id": "5807545",
+      "url": "https://sidof.segob.gob.mx/notas/5807545"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS",
+      "titulo": "Acuerdo por el que la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros hace del conocimiento del público en general, la suspensión de los términos y plazos, así como la atención presencial en la Unidad de Atención a Usuarios Occidente 1, ubicada en el Estado de Baja California, el día 02 de diciembre de 2026.",
+      "id": "5807547",
+      "url": "https://sidof.segob.gob.mx/notas/5807547"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "CENTRO NACIONAL DE CONTROL DE ENERGIA",
+      "titulo": "Acuerdo por el que se dan a conocer los días que no se consideran hábiles por el Centro Nacional de Control de Energía para el año 2027, así como el horario de atención al público.",
+      "id": "5807549",
+      "url": "https://sidof.segob.gob.mx/notas/5807549"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "dependencia": "INSTITUTO MEXICANO DEL SEGURO SOCIAL",
+      "titulo": "Acuerdo número ACDO.AS2.HCT.241126/352.P.DIR, dictado por el H. Consejo Técnico del Instituto Mexicano del Seguro Social en sesión ordinaria celebrada el 24 de noviembre de 2026, por el que se aprueba la modificación a los Lineamientos generales para el cumplimiento de la obligación establecida en el tercer párrafo del artículo 15 A de la Ley del Seguro Social, aprobados mediante Acuerdo ACDO.AS2.HCT.300322/68.P.DIR, publicado el 13 de abril de 2022.",
+      "id": "5807551",
+      "url": "https://sidof.segob.gob.mx/notas/5807551"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "PODER JUDICIAL",
+      "dependencia": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "titulo": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 67/2025, así como los Votos Concurrentes de la Ministra Sara Irene Herrerías Guerra y del Ministro Giovanni Azael Figueroa Mejía.",
+      "id": "5807553",
+      "url": "https://sidof.segob.gob.mx/notas/5807553"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "id": "5807555",
+      "url": "https://sidof.segob.gob.mx/notas/5807555"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasas de interés interbancarias de equilibrio.",
+      "id": "5807556",
+      "url": "https://sidof.segob.gob.mx/notas/5807556"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "id": "5807557",
+      "url": "https://sidof.segob.gob.mx/notas/5807557"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "BANCO DE MEXICO",
+      "titulo": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares).",
+      "id": "5807558",
+      "url": "https://sidof.segob.gob.mx/notas/5807558"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "titulo": "Extracto del Acuerdo G/JGA/96/2026, denominado \"Adscripciones y suplencias de personas Magistradas, en diversas Salas Regionales del Tribunal\".",
+      "id": "5807560",
+      "url": "https://sidof.segob.gob.mx/notas/5807560"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "titulo": "Acuerdo RBC-003/2026 por el que se declara inhábil el día 2 de diciembre de 2026, por causa de fuerza mayor, en las Salas Regionales en Baja California del Tribunal Federal de Justicia Administrativa.",
+      "id": "5807561",
+      "url": "https://sidof.segob.gob.mx/notas/5807561"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "ORGANISMOS AUTONOMOS",
+      "dependencia": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "titulo": "Calendario mensual de ministración del Presupuesto del Tribunal Federal de Justicia Administrativa para el ejercicio fiscal 2027, por unidad responsable, correspondiente al Acuerdo E/JGA/74/2026, denominado \"Distribución del presupuesto del Tribunal Federal de Justicia Administrativa para el Ejercicio Fiscal 2027\".",
+      "id": "5807562",
+      "url": "https://sidof.segob.gob.mx/notas/5807562"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582652",
+      "id": "5807571",
+      "url": "https://sidof.segob.gob.mx/notas/5807571"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583568",
+      "id": "5807572",
+      "url": "https://sidof.segob.gob.mx/notas/5807572"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583148",
+      "id": "5807573",
+      "url": "https://sidof.segob.gob.mx/notas/5807573"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583284",
+      "id": "5807564",
+      "url": "https://sidof.segob.gob.mx/notas/5807564"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583150",
+      "id": "5807575",
+      "url": "https://sidof.segob.gob.mx/notas/5807575"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583482",
+      "id": "5807576",
+      "url": "https://sidof.segob.gob.mx/notas/5807576"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583449",
+      "id": "5807577",
+      "url": "https://sidof.segob.gob.mx/notas/5807577"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583448",
+      "id": "5807578",
+      "url": "https://sidof.segob.gob.mx/notas/5807578"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583153",
+      "id": "5807579",
+      "url": "https://sidof.segob.gob.mx/notas/5807579"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583106",
+      "id": "5807580",
+      "url": "https://sidof.segob.gob.mx/notas/5807580"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583183",
+      "id": "5807581",
+      "url": "https://sidof.segob.gob.mx/notas/5807581"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583447",
+      "id": "5807582",
+      "url": "https://sidof.segob.gob.mx/notas/5807582"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583439",
+      "id": "5807583",
+      "url": "https://sidof.segob.gob.mx/notas/5807583"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583157",
+      "id": "5807584",
+      "url": "https://sidof.segob.gob.mx/notas/5807584"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582941",
+      "id": "5807585",
+      "url": "https://sidof.segob.gob.mx/notas/5807585"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583442",
+      "id": "5807586",
+      "url": "https://sidof.segob.gob.mx/notas/5807586"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582632",
+      "id": "5807587",
+      "url": "https://sidof.segob.gob.mx/notas/5807587"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:001201",
+      "id": "5807588",
+      "url": "https://sidof.segob.gob.mx/notas/5807588"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582960",
+      "id": "5807563",
+      "url": "https://sidof.segob.gob.mx/notas/5807563"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583152",
+      "id": "5807570",
+      "url": "https://sidof.segob.gob.mx/notas/5807570"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583443",
+      "id": "5807569",
+      "url": "https://sidof.segob.gob.mx/notas/5807569"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583127",
+      "id": "5807568",
+      "url": "https://sidof.segob.gob.mx/notas/5807568"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583159",
+      "id": "5807567",
+      "url": "https://sidof.segob.gob.mx/notas/5807567"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583168",
+      "id": "5807566",
+      "url": "https://sidof.segob.gob.mx/notas/5807566"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:583103",
+      "id": "5807565",
+      "url": "https://sidof.segob.gob.mx/notas/5807565"
+    },
+    {
+      "fecha": "2026-12-14",
+      "edicion": "Edición Matutina",
+      "seccion": "UNICA SECCION",
+      "organismo": "AVISOS JUDICIALES Y GENERALES",
+      "dependencia": "AVISOS",
+      "titulo": "Aviso REF:582450",
+      "id": "5807574",
+      "url": "https://sidof.segob.gob.mx/notas/5807574"
+    }
+  ]
+}
